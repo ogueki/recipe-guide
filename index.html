@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>簡単レシピ表示</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>楽天レシピ・カテゴリ別ランキング</h1>
+    <div style="margin-bottom: 20px;">
+        <label for="category-select">カテゴリを選択：</label>
+        <select id="category-select">
+            <option value="30">人気メニュー（総合）</option>
+            <option value="31">定番の肉料理</option>
+            <option value="32">定番の魚料理</option>
+            <option value="33">卵料理</option>
+            <option value="14">ご飯もの</option>
+            <option value="15">パスタ</option>
+            <option value="21">簡単料理・時短</option>
+            <option value="25">節約料理</option>
+        </select>
+    </div>
+    <div id="recipe-list" class="recipe-grid">読み込み中...</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
